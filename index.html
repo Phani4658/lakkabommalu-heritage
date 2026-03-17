@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LAKKA BOMALU | Heritage Toys</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              beige: '#FCD8A4',
+              'lacquer-red': '#93291E',
+              'accent-orange': '#F15C38',
+            },
+            fontFamily: {
+              heading: ['Fredoka', 'sans-serif'], // Arista 2.0 substitute
+              body: ['Montserrat', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background-color: #FCD8A4;
+        color: #93291E;
+      }
+      
+      /* Heritage Pattern using actual pattern image assets */
+      .heritage-pattern {
+        background-color: #FCD8A4;
+        background-image: url('/assets/pattern2.png');
+        background-repeat: repeat;
+        background-size: 280px 280px;
+      }
+
+      /* Single-row pattern strips used as section dividers */
+      .pattern-strip-1 { background-color: #93291E; background-image: url('/assets/pattern1.png'); background-repeat: repeat-x; background-size: auto 100%; height: 80px; box-shadow: 0 4px 16px rgba(147,41,30,0.35); }
+      .pattern-strip-2 { background-color: #F15C38; background-image: url('/assets/pattern2.png'); background-repeat: repeat-x; background-size: auto 100%; height: 80px; box-shadow: 0 4px 16px rgba(241,92,56,0.35); }
+      .pattern-strip-3 { background-color: #7c2016; background-image: url('/assets/pattern3.png'); background-repeat: repeat-x; background-size: auto 100%; height: 80px; box-shadow: 0 4px 16px rgba(147,41,30,0.25); }
+      .pattern-strip-4 { background-color: #c94826; background-image: url('/assets/pattern4.png'); background-repeat: repeat-x; background-size: auto 100%; height: 80px; box-shadow: 0 4px 16px rgba(241,92,56,0.25); }
+
+      /* Dot texture for section backgrounds */
+      .dot-texture {
+        background-image: radial-gradient(circle, rgba(147,41,30,0.09) 1.5px, transparent 1.5px);
+        background-size: 26px 26px;
+      }
+
+      /* Decorative gradient accent */
+      .section-accent {
+        background: linear-gradient(135deg, rgba(252,216,164,0) 0%, rgba(241,92,56,0.06) 50%, rgba(147,41,30,0.04) 100%);
+      }
+
+      .card-overlay {
+        background-color: rgba(252, 216, 164, 0.92);
+        backdrop-filter: blur(2px);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
